@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#101e25">
+    <meta name="description" content="A little Christmas magic for a big imagination.">
+    <title>Santa's Robot Workshop</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="src/app.js"></script>
+  </head>
+  <body>
+    <div class="snow" aria-hidden="true"></div>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Santa's workshop home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40"><rect x="8" y="12" width="24" height="20" rx="6"/><path d="M20 12V6M5 21H8M32 21H35"/><circle cx="15" cy="21" r="2"/><circle cx="25" cy="21" r="2"/><path d="M15 27H25"/></svg>
+          </span>
+          <span>SANTA'S WORKSHOP<span class="brand-subtitle">INVENTOR DIVISION</span></span>
+        </a>
+        <span class="north-pole"><span class="status-dot"></span> NORTH POLE <span class="north-pole-time">/ CHRISTMAS EVE</span></span>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="page-title">
+          <div class="hero-copy">
+            <div class="eyebrow"><span aria-hidden="true">&#10022;</span> A SPECIAL CHRISTMAS MISSION</div>
+            <h1 id="page-title">Santa's <span>robot workshop</span></h1>
+            <p class="hero-description">Big ideas. Clever robots.<br>And a little bit of Christmas magic.</p>
+            <button class="welcome-button" id="welcome-button" type="button"><span class="play-icon" aria-hidden="true">&#9654;</span> A message from Santa <span aria-hidden="true">&#8599;</span></button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <span class="art-label label-one">IMAGINATION: UNLIMITED</span>
+            <span class="art-label label-two"><span class="status-dot"></span> BUILDER DETECTED</span>
+            <svg class="hero-robot" viewBox="0 0 420 320">
+              <defs>
+                <linearGradient id="body-fill" x2="0.9" y2="1"><stop stop-color="#92efd0"/><stop offset="1" stop-color="#38ab99"/></linearGradient>
+                <linearGradient id="head-fill" x2="0.8" y2="1"><stop stop-color="#d5ffee"/><stop offset="1" stop-color="#6bd7bd"/></linearGradient>
+                <linearGradient id="hat-fill" x2="1" y2="1"><stop stop-color="#fb8b83"/><stop offset="1" stop-color="#d84355"/></linearGradient>
+              </defs>
+              <ellipse cx="215" cy="293" rx="114" ry="15" fill="#06141b" opacity=".7"/>
+              <path d="M95 278H339" stroke="#487a78" stroke-width="2" stroke-dasharray="4 7"/>
+              <g transform="rotate(-5 210 180)">
+                <rect x="164" y="229" width="33" height="41" rx="8" fill="#2e716b"/>
+                <rect x="225" y="229" width="33" height="41" rx="8" fill="#2e716b"/>
+                <rect x="149" y="260" width="52" height="24" rx="9" fill="#b5edda"/>
+                <rect x="225" y="260" width="52" height="24" rx="9" fill="#b5edda"/>
+                <path d="M148 182L118 196L102 172M276 180L306 152L301 128" fill="none" stroke="#61c8b3" stroke-width="21" stroke-linecap="round"/>
+                <circle cx="102" cy="169" r="16" fill="#d0fae8"/>
+                <path d="M293 123L291 109M301 123L306 106M309 127L321 116" stroke="#d0fae8" stroke-width="8" stroke-linecap="round"/>
+                <rect x="146" y="153" width="131" height="90" rx="22" fill="url(#body-fill)" stroke="#b4ffe4" stroke-width="2"/>
+                <rect x="175" y="173" width="72" height="42" rx="11" fill="#183e43"/>
+                <path d="M207 181L196 197H207L202 208L225 189H212L219 181Z" fill="#ffe194"/>
+                <circle cx="163" cy="223" r="4" fill="#215759"/><circle cx="260" cy="223" r="4" fill="#215759"/>
+                <path d="M175 232H246" stroke="#2d8e80" stroke-width="4" stroke-linecap="round"/>
+                <rect x="153" y="77" width="121" height="83" rx="23" fill="url(#head-fill)" stroke="#c4ffe8" stroke-width="2"/>
+                <rect x="165" y="96" width="96" height="44" rx="16" fill="#183b42"/>
+                <ellipse cx="191" cy="115" rx="7" ry="9" fill="#b8ffe4"/><ellipse cx="236" cy="115" rx="7" ry="9" fill="#b8ffe4"/>
+                <path d="M204 128Q214 137 225 128" fill="none" stroke="#b8ffe4" stroke-width="3" stroke-linecap="round"/>
+                <rect x="143" y="103" width="12" height="28" rx="5" fill="#3ea594"/><rect x="273" y="103" width="12" height="28" rx="5" fill="#3ea594"/>
+                <path d="M162 77Q183 4 225 27Q252 42 260 51L283 50Q268 17 238 11Q173 -3 154 77Z" fill="url(#hat-fill)"/>
+                <rect x="150" y="69" width="126" height="19" rx="9" fill="#fff3dd"/>
+                <circle cx="285" cy="50" r="14" fill="#fff3dd"/>
+              </g>
+              <g transform="translate(79 244) rotate(-12)"><rect width="47" height="28" rx="5" fill="#edb96c"/><rect x="6" y="-6" width="12" height="8" rx="3" fill="#ffe0a0"/><rect x="28" y="-6" width="12" height="8" rx="3" fill="#ffe0a0"/><path d="M4 23H43" stroke="#a26b37" stroke-width="3"/></g>
+              <g transform="translate(302 263) rotate(8)"><rect width="46" height="27" rx="5" fill="#9386d8"/><rect x="5" y="-6" width="12" height="8" rx="3" fill="#b7acef"/><rect x="28" y="-6" width="12" height="8" rx="3" fill="#b7acef"/></g>
+              <path d="M321 70L324 80L335 83L324 86L321 97L318 86L307 83L318 80Z" fill="#ffe19c"/>
+              <path d="M106 116L108 123L116 125L108 128L106 136L103 128L95 125L103 123Z" fill="#a8efd7"/>
+            </svg>
+          </div>
+        </section>
+
+        <section class="collection-panel" aria-labelledby="collection-heading">
+          <div class="collection-heading">
+            <div><h2 id="collection-heading">Your mystery symbols</h2><p>Collect them all. Let the magic do the rest.</p></div>
+            <span id="progress-label" class="progress-label" role="status">0 of 9 symbols collected</span>
+          </div>
+          <div id="symbol-tray" class="symbol-tray" aria-label="Collected mystery symbols"></div>
+          <div class="collection-footer"><span><span class="tiny-star" aria-hidden="true">&#10022;</span> A secret surprise is hiding in these symbols.</span><span id="collection-status">LET'S FIND THEM</span></div>
+        </section>
+
+        <section class="missions" aria-labelledby="missions-heading">
+          <div class="section-heading"><div><span class="eyebrow small">READY, INVENTOR?</span><h2 id="missions-heading">Choose your next mission</h2></div><span class="mission-note">Any order. Your adventure.</span></div>
+          <div id="question-grid" class="question-grid"></div>
+        </section>
+
+        <section class="magic-panel" aria-labelledby="magic-heading">
+          <div class="magic-symbol" aria-hidden="true">&#10022;</div>
+          <div class="magic-copy"><h2 id="magic-heading">A little Christmas magic awaits</h2><p id="magic-description">Find all 9 symbols to unlock the big surprise.</p></div>
+          <button id="magic-button" class="primary-button" type="button" disabled>Start the magic <span aria-hidden="true">&#10022;</span></button>
+        </section>
+        <p id="storage-notice" class="storage-notice" role="alert" hidden></p>
+        <noscript><p class="storage-notice">Please enable JavaScript to open the workshop and answer the missions.</p></noscript>
+      </main>
+      <footer><span>MADE WITH LOVE &amp; A LITTLE NORTH POLE MAGIC</span><button id="parent-button" class="text-button" type="button">Grown-up corner <span aria-hidden="true">&#8599;</span></button></footer>
+    </div>
+
+    <dialog id="question-dialog" class="question-dialog">
+      <div class="dialog-topbar"><span id="question-category" class="eyebrow small"></span><button type="button" class="close-button" data-close="question-dialog" aria-label="Close mission">&times;</button></div>
+      <div class="question-layout">
+        <div class="briefing-column">
+          <div class="santa-screen">
+            <video id="question-video" controls playsinline preload="metadata" hidden></video>
+            <div id="santa-placeholder" class="santa-placeholder"><div class="santa-avatar" aria-hidden="true">&#127877;</div><span class="eyebrow small">MESSAGE FROM SANTA</span><h3>Your mission briefing</h3><p>Read the question, take your time,<br>and let your clever thinking shine.</p></div>
+          </div>
+          <p id="video-error" class="media-error" role="alert" hidden></p>
+          <div id="question-visual" class="question-visual" aria-hidden="true"></div>
+          <p class="briefing-note">No rush. Great ideas take a little thinking.</p>
+        </div>
+        <div class="answer-column">
+          <span id="question-number" class="mission-number"></span>
+          <h2 id="question-title"></h2>
+          <p id="question-text" class="question-text"></p>
+          <form id="answer-form" novalidate>
+            <label for="answer-input">Your answer</label>
+            <div class="answer-input-wrap"><input id="answer-input" type="text" inputmode="numeric" autocomplete="off" enterkeyhint="done" maxlength="8" placeholder="?" aria-describedby="answer-feedback"><span aria-hidden="true">&#10022;</span></div>
+            <button class="primary-button" type="submit">Check answer <span aria-hidden="true">&#8594;</span></button>
+          </form>
+          <p id="answer-feedback" class="answer-feedback" role="status" aria-live="polite"></p>
+          <div id="reward-display" class="reward-display" hidden><span id="reward-symbol" class="reward-symbol"></span><span>One step closer to the surprise!</span></div>
+          <div id="hint-area"><button id="hint-button" class="text-button" type="button"><span aria-hidden="true">&#10022;</span> Give me a hint</button><p id="hint-text" class="hint-text" role="status"></p></div>
+          <button id="mission-back" class="secondary-button" type="button" data-close="question-dialog">Back to workshop</button>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog id="welcome-dialog" class="small-dialog" aria-labelledby="welcome-title">
+      <div class="dialog-topbar"><span class="eyebrow small">A VERY SPECIAL MESSAGE</span><button class="close-button" type="button" data-close="welcome-dialog" aria-label="Close Santa's message">&times;</button></div>
+      <h2 id="welcome-title">Hello, young inventor!</h2>
+      <div class="santa-screen welcome-screen"><video id="welcome-video" controls playsinline preload="metadata" hidden></video><div id="welcome-placeholder" class="santa-placeholder"><div class="santa-avatar" aria-hidden="true">&#127877;</div><h3>Santa's special surprise</h3><p>I have a special surprise for you. Hidden in my robot workshop are nine mystery symbols. Choose any mission, solve its puzzle, and collect a symbol.</p><p>When you have them all, we'll count down together and let Christmas magic uncover the surprise!</p></div></div>
+      <p id="welcome-video-error" class="media-error" role="alert" hidden></p>
+      <button class="primary-button wide" type="button" data-close="welcome-dialog">Let's explore <span aria-hidden="true">&#8594;</span></button>
+    </dialog>
+
+    <dialog id="reveal-dialog" class="reveal-dialog" aria-labelledby="reveal-heading">
+      <div class="reveal-stars" aria-hidden="true"></div>
+      <div class="reveal-content">
+        <span class="eyebrow">NORTH POLE MAGIC: ACTIVATED</span>
+        <h2 id="reveal-heading">Let's count down together!</h2>
+        <p id="reveal-instructions">Say the numbers out loud. Something wonderful is coming...</p>
+        <div id="countdown-number" class="countdown-number" role="status" aria-live="assertive"></div>
+        <p id="reveal-announcement" class="sr-only" role="status" aria-live="polite"></p>
+        <div id="reveal-word" class="reveal-word" aria-label="Nine scrambled mystery symbols"></div>
+        <div id="reveal-message" class="reveal-message" hidden>
+          <p class="eyebrow">YOUR IDEAS CAN BECOME REAL</p>
+          <h3>Merry Christmas, inventor!</h3>
+          <p>A <strong>3D printer</strong> to build things you've only imagined.<br>Your next adventure is making something together.</p>
+          <div class="printer-art" aria-hidden="true"><div class="printer-frame"><span class="printer-beam"></span><span class="printer-head"></span><span class="printed-brick"></span><span class="printer-bed"></span></div></div>
+          <video id="final-video" controls playsinline preload="metadata" hidden></video>
+          <p id="final-video-error" class="media-error" role="alert" hidden></p>
+          <p id="gift-location" class="gift-location"></p>
+        </div>
+        <button class="secondary-button" type="button" data-close="reveal-dialog">Back to workshop</button>
+      </div>
+    </dialog>
+
+    <dialog id="parent-dialog" class="small-dialog parent-dialog" aria-labelledby="parent-heading">
+      <div class="dialog-topbar"><span class="eyebrow small">FOR THE GROWN-UPS</span><button class="close-button" type="button" data-close="parent-dialog" aria-label="Close grown-up corner">&times;</button></div>
+      <h2 id="parent-heading">Ready for Christmas?</h2>
+      <p>Progress is saved on this browser. Your Santa recordings are optional; every mission also works with text.</p>
+      <div class="setup-note"><h3>Adding your videos</h3><p>Put your MP4 recordings in <code>assets/videos/</code>, then set their paths in <code>src/content.js</code>. The README has filenames, recording scripts, and iPad instructions.</p><p id="video-setup-status"></p></div>
+      <button id="reset-button" class="secondary-button danger" type="button">Reset adventure</button>
+      <div id="reset-confirmation" class="reset-confirmation" hidden><p>Start over? All collected symbols and the reveal will be cleared on this browser.</p><div class="reset-actions"><button id="confirm-reset" class="primary-button" type="button">Yes, start over</button><button id="cancel-reset" class="secondary-button" type="button">Keep progress</button></div></div>
+    </dialog>
+  </body>
+</html>
