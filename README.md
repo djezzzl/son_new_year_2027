@@ -43,11 +43,11 @@ To update the public story, change the files and push to `master`. The repositor
 - Browser-local progress, visible storage/media errors, reduced-motion support, and inline video controls.
 - Original robot illustrations and brick-inspired styling; no external images, fonts, tracking, or accounts.
 
-The site works immediately in text-first mode. Actual Santa recordings are not included.
+Santa recordings are included for the welcome, all nine missions, and the finale.
 
 ## Add your Santa recordings
 
-Create `assets/videos/` and put your recordings there. Export MP4 using **H.264 video and AAC audio**, preferably 720p or 1080p. Landscape 16:9 suits the mission panel; portrait recordings also fit without cropping. Keep each question clip short, speak slowly, and do not say its answer or symbol.
+To replace a recording, put its MP4 in `assets/videos/`. Use **H.264 video and AAC audio**. Landscape 16:9 suits the mission panel; portrait recordings also fit without cropping. Keep each question clip short, speak slowly, and do not say its answer or symbol.
 
 Edit the matching entries in `src/content.js`, for example:
 

@@ -2,7 +2,7 @@ export const questions = [
   {
     id: 'delivery', title: 'Brick delivery', category: 'SUPPLY STATION', symbol: 'N',
     color: 'mint', icon: 'truck', finalIndex: 5,
-    text: "Santa's workshop has 48 red bricks and 37 blue bricks. A robot uses 29 bricks to build a vehicle. How many bricks remain?",
+    text: 'Santa has 48 red bricks and 37 blue bricks. A robot uses 29. How many bricks are left?',
     answer: 56,
     hints: ['First find the total number of red and blue bricks.', 'Add 48 and 37, then subtract 29. Try subtracting 30 and adding 1 back.'],
     visual: ['48 red', '37 blue', '29 used'],
@@ -10,7 +10,7 @@ export const questions = [
   {
     id: 'production', title: 'Robot production', category: 'ASSEMBLY BAY', symbol: '3',
     color: 'blue', icon: 'robot', finalIndex: 0,
-    text: 'Each robot needs 14 pieces. Santa builds 6 robots and a charging station that needs 18 more pieces. How many pieces does he use altogether?',
+    text: 'Santa builds 6 robots using 14 pieces each, plus a station using 18 pieces. How many pieces in total?',
     answer: 102,
     hints: ['Find the pieces for all 6 robots before counting the charging station.', 'Calculate 6 times 14, then add 18. You can split 14 into 10 and 4.'],
     visual: ['6 robots', '14 each', '+18 station'],
@@ -18,7 +18,7 @@ export const questions = [
   {
     id: 'energy', title: 'Energy sharing', category: 'POWER CORE', symbol: 'R',
     color: 'yellow', icon: 'bolt', finalIndex: 3,
-    text: 'There are 96 energy cubes to share equally among 8 robots. How many cubes does each robot receive?',
+    text: 'Share 96 energy cubes equally among 8 robots. How many cubes does each get?',
     answer: 12,
     hints: ['Every robot must receive the same amount.', 'Divide 96 by 8. Start by giving each robot 10 cubes, then share what is left.'],
     visual: ['96 cubes', '8 robots', 'Equal shares'],
@@ -26,7 +26,7 @@ export const questions = [
   {
     id: 'repair', title: 'Repair supplies', category: 'REPAIR GARAGE', symbol: 'T',
     color: 'pink', icon: 'wrench', finalIndex: 6,
-    text: 'A mechanic has 125 spare parts. She uses 47 to repair a truck and 38 to repair a robot. How many parts remain?',
+    text: 'A mechanic has 125 parts. She uses 47 for a truck and 38 for a robot. How many parts are left?',
     answer: 40,
     hints: ['There are two repairs. Count the parts used for both.', 'Add 47 and 38, then subtract that total from 125.'],
     visual: ['125 parts', '47 truck', '38 robot'],
@@ -34,7 +34,7 @@ export const questions = [
   {
     id: 'wheels', title: 'Wheel warehouse', category: 'VEHICLE LAB', symbol: 'D',
     color: 'purple', icon: 'wheel', finalIndex: 1,
-    text: 'There are 7 boxes with 8 wheels in each. The builders use 19 wheels. How many wheels are left?',
+    text: '7 boxes hold 8 wheels each. Builders use 19 wheels. How many wheels are left?',
     answer: 37,
     hints: ['How many wheels are in all 7 boxes?', 'Multiply 7 by 8, then subtract 19. Subtracting 20 and adding 1 back might help.'],
     visual: ['7 boxes', '8 each', '19 used'],
@@ -42,7 +42,7 @@ export const questions = [
   {
     id: 'sequence', title: 'Secret sequence', category: 'CODE TERMINAL', symbol: 'E',
     color: 'orange', icon: 'terminal', finalIndex: 7,
-    text: 'A robot displays 12, 19, 28, 39, 52, ... The jumps grow by the same amount each time. What number comes next?',
+    text: '12, 19, 28, 39, 52, ... Each jump grows by the same amount. What comes next?',
     answer: 67,
     hints: ['Look at the difference between each pair of numbers.', 'The jumps are 7, 9, 11, 13. What is the next jump? Add it to 52.'],
     visual: ['12 / 19 / 28', '39 / 52 / ?'],
@@ -50,7 +50,7 @@ export const questions = [
   {
     id: 'fleet', title: 'Building the fleet', category: 'MEGA BUILD', symbol: 'P',
     color: 'blue', icon: 'fleet', finalIndex: 2,
-    text: 'Three large robots need 24 bricks each. Two small robots need 18 bricks each. How many bricks are needed altogether?',
+    text: '3 large robots need 24 bricks each. 2 small robots need 18 each. How many bricks in total?',
     answer: 108,
     hints: ['Count the large robots and small robots separately.', 'Calculate 3 times 24 and 2 times 18. Then add the two totals.'],
     visual: ['3 large x24', '2 small x18'],
@@ -58,7 +58,7 @@ export const questions = [
   {
     id: 'crates', title: 'Mystery crates', category: 'CARGO HOLD', symbol: 'R',
     color: 'mint', icon: 'crates', finalIndex: 8,
-    text: 'Four identical crates contain the same number of bricks. There are also 17 loose bricks. Altogether, Santa counts 85 bricks. How many bricks are in each crate?',
+    text: '4 crates hold equal numbers of bricks. With 17 loose bricks, there are 85 in total. How many bricks per crate?',
     answer: 17,
     hints: ['Remove the loose bricks before sharing the rest between the crates.', 'Subtract 17 from 85, then divide the result by 4.'],
     visual: ['4 crates', '+17 loose', '85 total'],
@@ -66,7 +66,7 @@ export const questions = [
   {
     id: 'build', title: 'The final build', category: 'INVENTOR CHALLENGE', symbol: 'I',
     color: 'yellow', icon: 'rocket', finalIndex: 4,
-    text: 'Santa has 126 bricks. He builds 7 vehicles using 14 bricks each, then shares all the remaining bricks equally among 4 robots. How many bricks does each robot get?',
+    text: 'Santa has 126 bricks. He uses 14 each for 7 vehicles, then shares the rest equally among 4 robots. How many bricks does each get?',
     answer: 7,
     hints: ['Find the bricks used for the vehicles, then find what is left.', 'Multiply 7 by 14. Subtract that from 126. Divide the remaining bricks by 4.'],
     visual: ['126 bricks', '7 vehicles x14', '4 robots'],

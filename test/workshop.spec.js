@@ -38,7 +38,7 @@ test('touch-friendly home, retries, hints and persistent rewards', async ({ page
   );
   expect(sizes.every(size => size.width >= 44 && size.height >= 44)).toBe(true);
   await openChallenge(page, 3);
-  await expect(page.locator('#santa-placeholder')).toBeVisible();
+  await expect(page.locator('#question-video')).toBeVisible();
   await page.getByRole('button', { name: 'Check answer' }).click();
   await expect(page.locator('#answer-feedback')).toContainText('Type an answer');
   await page.getByLabel('Your answer').fill('41');
@@ -154,6 +154,29 @@ test('configured Santa videos have inline controls and broken videos fall back t
   await expect(page.locator('#video-error')).toContainText("couldn't load");
   await expect(page.locator('#santa-placeholder')).toBeVisible();
   await expect(page.locator('#question-text')).toContainText('14 pieces');
+});
+
+test('recorded videos load for the welcome, each mission and the finale', async ({ page }) => {
+  test.setTimeout(60_000);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/');
+  await page.getByRole('button', { name: 'A message from Santa' }).click();
+  await expect(page.locator('#welcome-video')).toHaveAttribute('src', 'assets/videos/welcome.mp4');
+  await expect.poll(() => page.locator('#welcome-video').evaluate(video => video.readyState)).toBeGreaterThanOrEqual(1);
+  await page.getByRole('button', { name: "Let's explore" }).click();
+  for (const [index, question] of questions.entries()) {
+    await openChallenge(page, index);
+    await expect(page.locator('#question-video')).toHaveAttribute('src', `assets/videos/${question.id}.mp4`);
+    await expect.poll(() => page.locator('#question-video').evaluate(video => video.readyState)).toBeGreaterThanOrEqual(1);
+    await page.getByRole('button', { name: 'Back to workshop' }).click();
+  }
+  await page.evaluate(ids => {
+    localStorage.setItem('santas-robot-workshop-v1', JSON.stringify({ version: 1, solved: ids, revealed: false }));
+  }, questions.map(question => question.id));
+  await page.reload();
+  await page.getByRole('button', { name: 'Start the magic' }).click();
+  await expect(page.locator('#final-video')).toHaveAttribute('src', 'assets/videos/finale.mp4', { timeout: 8000 });
+  await expect.poll(() => page.locator('#final-video').evaluate(video => video.readyState)).toBeGreaterThanOrEqual(1);
 });
 
 test('countdown can be cancelled and reduced motion still shows the final gift', async ({ page }) => {
